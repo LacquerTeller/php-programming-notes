@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/HnrWTmX30JB6CJMbS">
+  <a href="https://share.google/azzSa3z3yslAgbc4u">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20NOTES-4527A0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=B388FF" alt="Open the Notes" />
   </a>
 </div>
@@ -194,7 +194,7 @@ Install Laravel or Symfony.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/HnrWTmX30JB6CJMbS">
+  <a href="https://share.google/azzSa3z3yslAgbc4u">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20NOTES-4527A0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=B388FF" alt="Start the Notes" />
   </a>
 </div>
@@ -315,7 +315,7 @@ Yes — starts from basics.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/HnrWTmX30JB6CJMbS">
+  <a href="https://share.google/azzSa3z3yslAgbc4u">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20NOTES-4527A0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=B388FF" alt="Open the Notes" />
   </a>
 </div>
